@@ -1,0 +1,34 @@
+# Entorno
+.env
+.env.local
+
+# Uploads de usuarios
+app/uploads/*
+!app/uploads/.gitkeep
+
+# Logs
+*.log
+logs/
+
+# IDE
+.idea/
+.vscode/
+.claude/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+docker/mysql/data/
+
+# Composer (si se usa en el futuro)
+vendor/
+composer.lock
+
+# Node (si se usa en el futuro)
+node_modules/
+package-lock.json
